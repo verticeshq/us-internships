@@ -47,4 +47,4 @@ This shortlist is refreshed automatically every six hours.
 | Cloudflare | [Product Manager Intern (2027) - Austin, TX](https://www.verticeshq.com/jobs/search?jobId=5469046677&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Austin, Texas, United States |
 | CannonDesign | [Technology Student Intern](https://www.verticeshq.com/jobs/search?jobId=5769679458&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Houston, Texas, United States |
 
-<!-- Pages build: 7cd02943f576f41391d86ca08ff996d52374c26939ccfd41b25b8ec8a159d795 -->
+<!-- Pages build: 22b160c6d6304cee957f09616552d9c3d1fc696beca947062c143f7e31eb64e6 -->
