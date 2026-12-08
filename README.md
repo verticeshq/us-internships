@@ -2,7 +2,9 @@
 
 [Open the job board](https://verticeshq.github.io/us-internships/) · [Browse on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme)
 
-This shortlist is refreshed automatically every six hours.
+Listings refresh automatically every six hours.
+
+## Latest listings
 
 | Company | Role | Location |
 | --- | --- | --- |
@@ -46,5 +48,13 @@ This shortlist is refreshed automatically every six hours.
 | Cell Signaling Technology | [Automation Internship](https://www.verticeshq.com/jobs/search?jobId=5094221305&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Danvers, Massachusetts, United States |
 | Cloudflare | [Product Manager Intern (2027) - Austin, TX](https://www.verticeshq.com/jobs/search?jobId=5469046677&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Austin, Texas, United States |
 | CannonDesign | [Technology Student Intern](https://www.verticeshq.com/jobs/search?jobId=5769679458&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Houston, Texas, United States |
+| Xometry | [Corporate Development Intern](https://www.verticeshq.com/jobs/search?jobId=6971279647&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | North Bethesda, Maryland, United States |
+| Sony Music Entertainment | [Summer 2027 Essential Worship/Music Publishing (Creative or Publishing Admin) Internship, Nashville, TN - Onsite](https://www.verticeshq.com/jobs/search?jobId=7284948849&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Nashville, Tennessee, United States |
+| Wing | [Machine Learning Engineering Intern, Summer 2027](https://www.verticeshq.com/jobs/search?jobId=7826519719&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Palo Alto, California, United States |
+| Cloudflare | [Software Engineer Intern (2027) - Austin, TX](https://www.verticeshq.com/jobs/search?jobId=8406513255&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Austin, Texas, United States |
+| SingleStore | [Software Engineer Intern- Helios- 2027](https://www.verticeshq.com/jobs/search?jobId=8409406057&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
+| Cell Signaling Technology | [Lab Internship](https://www.verticeshq.com/jobs/search?jobId=9579312313&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Danvers, Massachusetts, United States |
+| Xometry | [Talent Operations Intern](https://www.verticeshq.com/jobs/search?jobId=9802684049&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | North Bethesda, Maryland, United States |
+| Wing | [Aerodynamics Engineering Intern, Summer 2027](https://www.verticeshq.com/jobs/search?jobId=9835618679&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Palo Alto, California, United States |
 
-<!-- Pages build: 22b160c6d6304cee957f09616552d9c3d1fc696beca947062c143f7e31eb64e6 -->
+<!-- Pages build: 9d678d53da6f27ac5a7e6f1f8f5d7dcb9895f073bb727c565e0449b852b13674 -->
