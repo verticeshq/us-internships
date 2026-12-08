@@ -1,2 +1,5 @@
-# us-internships
-Fresh internship and co-op listings in the United States, curated by Vertices.
+# Internships in the United States
+
+[Browse on Vertices](https://www.verticeshq.com/jobs/search)
+
+The first automated refresh will publish the current shortlist.
