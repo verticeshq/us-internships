@@ -7,7 +7,9 @@ This shortlist is refreshed automatically every six hours.
 | Company | Role | Location |
 | --- | --- | --- |
 | Parspec | [Application Engineer Intern](https://www.verticeshq.com/jobs/search?jobId=1057682689&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | San Mateo, California, United States |
+| Together AI | [Research Intern, Inference (Summer 2027)](https://www.verticeshq.com/jobs/search?jobId=1063795204&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | San Francisco, California, United States |
 | iCapital | [Data Governance, Engineering and Analytics - Summer 2027 Intern](https://www.verticeshq.com/jobs/search?jobId=1091339745&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | New York, New York, United States |
+| Rubrik | [Sales Engineering Intern, Summer 2027](https://www.verticeshq.com/jobs/search?jobId=1195832279&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Austin, Texas, United States |
 | Samsara | [Account Development Representative Intern - Atlanta](https://www.verticeshq.com/jobs/search?jobId=1686032481&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Atlanta, Georgia, United States |
 | KnowBe4 | [Brand Marketing Summer Internship (Hybrid)](https://www.verticeshq.com/jobs/search?jobId=1741735434&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Arlington, Virginia, United States |
 | Duolingo | [Technical Animator, Thrive Intern](https://www.verticeshq.com/jobs/search?jobId=2299328375&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Pittsburgh, Pennsylvania, United States |
@@ -17,18 +19,16 @@ This shortlist is refreshed automatically every six hours.
 | MerQube Inc | [Financial Engineering Intern](https://www.verticeshq.com/jobs/search?jobId=5896823373&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | New York, New York, United States |
 | g2 | [AI Engineering Intern](https://www.verticeshq.com/jobs/search?jobId=5988324834&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Chicago, Illinois, United States |
 | Ivalua | [Value Engineering Specialist (3-Month Internship)](https://www.verticeshq.com/jobs/search?jobId=6063414303&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Redwood City, California, United States |
+| Together AI | [Systems Research Engineer Intern - GPU Programming (Summer 2027)](https://www.verticeshq.com/jobs/search?jobId=6137951161&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | San Francisco, California, United States |
 | Duolingo | [Motion Designer Thrive Intern](https://www.verticeshq.com/jobs/search?jobId=7894526940&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Detroit, Michigan, United States |
 | iCapital | [Platform Infrastructure - Summer 2027 Intern](https://www.verticeshq.com/jobs/search?jobId=8184910188&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | New York, New York, United States |
+| Together AI | [Research Intern, Frontier Agents (Summer 2027)](https://www.verticeshq.com/jobs/search?jobId=8568949034&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | San Francisco, California, United States |
 | Lincoln International | [2027 Summer Analyst Intern, Asset-backed Finance](https://www.verticeshq.com/jobs/search?jobId=8752732052&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | New York, New York, United States |
+| Waymo | [2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer](https://www.verticeshq.com/jobs/search?jobId=9951282087&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Mountain View, California, United States |
 | Airbnb | [Legal Intern, Privacy](https://www.verticeshq.com/jobs/search?jobId=1046722983&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
 | Airbnb | [Legal Intern, General Counsel](https://www.verticeshq.com/jobs/search?jobId=1423974898&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
 | Airbnb | [Legal Intern, Tax](https://www.verticeshq.com/jobs/search?jobId=1486565695&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
-| Power Digital | [Sales Development Representative Internship, Spring 2027](https://www.verticeshq.com/jobs/search?jobId=1011438440&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
-| Power Digital | [Social Commerce Intern, Spring 2027](https://www.verticeshq.com/jobs/search?jobId=1824734227&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
 | Power Digital | [B2B Copywriting Intern, Spring 2027](https://www.verticeshq.com/jobs/search?jobId=4147171137&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
-| Power Digital | [Marketing Operations Intern, Spring 2027](https://www.verticeshq.com/jobs/search?jobId=4582518201&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
-| Power Digital | [Creators (UGC) Intern, Spring 2027](https://www.verticeshq.com/jobs/search?jobId=5467771119&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
-| Power Digital | [Programmatic Internship, Spring 2027](https://www.verticeshq.com/jobs/search?jobId=5749133771&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | United States |
 | Xometry | [SEC Reporting &amp; Technical Accounting Intern](https://www.verticeshq.com/jobs/search?jobId=1007960524&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | North Bethesda, Maryland, United States |
 | Sony Music Entertainment | [Summer 2027 Internship, Miami - Onsite](https://www.verticeshq.com/jobs/search?jobId=1032006518&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Miami, Florida, United States |
 | Wing | [Data Scientist Intern, Summer 2027](https://www.verticeshq.com/jobs/search?jobId=1050367854&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Palo Alto, California, United States |
@@ -47,4 +47,4 @@ This shortlist is refreshed automatically every six hours.
 | Cloudflare | [Product Manager Intern (2027) - Austin, TX](https://www.verticeshq.com/jobs/search?jobId=5469046677&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Austin, Texas, United States |
 | CannonDesign | [Technology Student Intern](https://www.verticeshq.com/jobs/search?jobId=5769679458&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) | Houston, Texas, United States |
 
-<!-- Pages build: 53c0d685d2afa0280e59e5156eed5538885bb17c9e2951e7a7db2392eabe28d2 -->
+<!-- Pages build: 61382027fe5d275a63715b6243f0d05ad0dc24540cb2476f0f9e994795049115 -->
