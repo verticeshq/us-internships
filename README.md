@@ -4,7 +4,7 @@
 
 Browse internships and co-ops for students and recent graduates.
 
-**359 openings in the latest refresh** · Updates every six hours
+**359 openings in the latest refresh** · Updates every hour
 
 [Browse the job board](https://verticeshq.github.io/us-internships/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme#connect)
 
@@ -379,4 +379,4 @@ Browse internships and co-ops for students and recent graduates.
 | **Electrical Student Intern** | CannonDesign | Buffalo, New York, United States | 9 Nov 2026 | [View job ↗](https://www.verticeshq.com/jobs/search?jobId=7673272644&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | **Structural Student Intern** | CannonDesign | Buffalo, New York, United States | 9 Nov 2026 | [View job ↗](https://www.verticeshq.com/jobs/search?jobId=8835391343&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
-<!-- Pages build: 6221fe88d11d298c782b8b0ce7be132f28171e126fcc259688a5e5dc65734d9f -->
+<!-- Pages build: f5815dbdad0ed98d1bc644bd17bbed3f994e1df20485a23e23068257c1018237 -->
