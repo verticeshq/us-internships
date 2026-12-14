@@ -4,7 +4,7 @@
 
 Internships and co-ops for students and recent graduates.
 
-![Openings](https://img.shields.io/badge/Openings-273-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-0-16a34a) ![Companies](https://img.shields.io/badge/Companies-82-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-272-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-0-16a34a) ![Companies](https://img.shields.io/badge/Companies-82-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-internships/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme#connect)
 
@@ -14,7 +14,7 @@ Internships and co-ops for students and recent graduates.
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [Engineering - Software](#readme-category-engineering-software) · 53 | [Finance and Investment](#readme-category-finance-and-investment) · 39 | [Marketing and Communications](#readme-category-marketing-and-communications) · 19 |
+| [Engineering - Software](#readme-category-engineering-software) · 52 | [Finance and Investment](#readme-category-finance-and-investment) · 39 | [Marketing and Communications](#readme-category-marketing-and-communications) · 19 |
 | [Education and Training](#readme-category-education-and-training) · 18 | [Data and Analytics](#readme-category-data-and-analytics) · 17 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 15 |
 | [Engineering - Hardware](#readme-category-engineering-hardware) · 13 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 11 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 10 |
 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 9 | [Engineering (General)](#readme-category-engineering-general) · 8 | [Information Technology](#readme-category-information-technology) · 8 |
@@ -29,11 +29,10 @@ Internships and co-ops for students and recent graduates.
 
 ### Engineering - Software
 
-53 listings · [Back to categories ↑](#browse-by-category)
+52 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Planet | **Intern, Software Engineer - Enterprise AI** | San Francisco, California | 🔀 Hybrid | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2857896898&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Planet | **Intern, Space Operations - Collection Planning** | San Francisco, California | 🔀 Hybrid | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4470606027&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Truveta | **ML PhD Intern - LLMs &amp; Generative AI** | Seattle, Washington | 🏠 Remote | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5720498801&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Waymo | **2027 Summer Intern, BS/MS, Machine Learning Engineer** | Mountain View, California | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6000100006&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
@@ -569,4 +568,4 @@ Internships and co-ops for students and recent graduates.
 | Galaxy | **2027 Site Reliability Engineer Intern-Afton, Texas** | Afton, Texas | 🏢 On-site | 18 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4682966779&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
 
-<!-- Pages build: c59be7d358514adf8a93a66a7e9b3afe63b53150b460a8a80fd336655dad2360 -->
+<!-- Pages build: 218f34bad048e2597679b51ad3e6ca1c8636ecf4628d2268c053b7aee3e66052 -->
