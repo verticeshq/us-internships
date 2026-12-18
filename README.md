@@ -4,7 +4,7 @@
 
 Internships and co-ops for students and recent graduates.
 
-![Openings](https://img.shields.io/badge/Openings-271-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-16-16a34a) ![Companies](https://img.shields.io/badge/Companies-80-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-270-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-16-16a34a) ![Companies](https://img.shields.io/badge/Companies-79-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-internships/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme#connect)
 
@@ -15,7 +15,7 @@ Internships and co-ops for students and recent graduates.
 | Jump to a category | | |
 | --- | --- | --- |
 | [Engineering - Software](#readme-category-engineering-software) · 59 | [Finance and Investment](#readme-category-finance-and-investment) · 36 | [Marketing and Communications](#readme-category-marketing-and-communications) · 22 |
-| [Data and Analytics](#readme-category-data-and-analytics) · 18 | [Education and Training](#readme-category-education-and-training) · 18 | [Engineering - Hardware](#readme-category-engineering-hardware) · 14 |
+| [Data and Analytics](#readme-category-data-and-analytics) · 18 | [Education and Training](#readme-category-education-and-training) · 18 | [Engineering - Hardware](#readme-category-engineering-hardware) · 13 |
 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 10 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 10 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 9 |
 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 9 | [Information Technology](#readme-category-information-technology) · 8 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 7 |
 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 7 | [Engineering (General)](#readme-category-engineering-general) · 6 | [Engineering - Mechanical](#readme-category-engineering-mechanical) · 5 |
@@ -227,7 +227,7 @@ Internships and co-ops for students and recent graduates.
 
 ### Engineering - Hardware
 
-14 listings · [Back to categories ↑](#browse-by-category)
+13 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -241,7 +241,6 @@ Internships and co-ops for students and recent graduates.
 | SambaNova Systems | **DFT Engineer Intern** | Austin, Texas / San Jose, California | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4388350929&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | SambaNova Systems | **Physical Design Engineer Intern** | Austin, Texas / San Jose, California | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4682976437&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | SambaNova Systems | **Design Verification Engineer Intern** | Austin, Texas / San Jose, California | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7212710794&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Nebius | **Data Center Technician (Early Talent)** | Minnesota | 🏢 On-site | 23 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8879109248&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Optiver | **FPGA Engineer Intern (Summer 2027 - Austin)** | Austin, Texas | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1077562370&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Optiver | **FPGA Engineer Intern (Summer 2027 - Chicago)** | Chicago, Illinois | 🏢 On-site | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6802989288&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Optiver | **Graduate FPGA Engineer (2027 Start - Chicago)** | Chicago, Illinois | — | 20 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9492571407&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
