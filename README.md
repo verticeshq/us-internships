@@ -4,7 +4,7 @@
 
 Internships and co-ops for students and recent graduates.
 
-![Openings](https://img.shields.io/badge/Openings-256-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-0-16a34a) ![Companies](https://img.shields.io/badge/Companies-78-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-255-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-0-16a34a) ![Companies](https://img.shields.io/badge/Companies-77-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-internships/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme#connect)
 
@@ -14,7 +14,7 @@ Internships and co-ops for students and recent graduates.
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [Engineering - Software](#readme-category-engineering-software) · 55 | [Finance and Investment](#readme-category-finance-and-investment) · 30 | [Marketing and Communications](#readme-category-marketing-and-communications) · 24 |
+| [Engineering - Software](#readme-category-engineering-software) · 54 | [Finance and Investment](#readme-category-finance-and-investment) · 30 | [Marketing and Communications](#readme-category-marketing-and-communications) · 24 |
 | [Education and Training](#readme-category-education-and-training) · 18 | [Data and Analytics](#readme-category-data-and-analytics) · 14 | [Engineering - Hardware](#readme-category-engineering-hardware) · 12 |
 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 10 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 10 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 9 |
 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 9 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 7 | [Information Technology](#readme-category-information-technology) · 7 |
@@ -29,7 +29,7 @@ Internships and co-ops for students and recent graduates.
 
 ### Engineering - Software
 
-55 listings · [Back to categories ↑](#browse-by-category)
+54 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -86,7 +86,6 @@ Internships and co-ops for students and recent graduates.
 | SambaNova Systems | **Runtime Engineer Intern** | Austin, Texas / San Jose, California | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8985018487&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | SambaNova Systems | **Cloud Platform Engineer Intern (San Jose)** | San Jose, California | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9535440701&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Instead | **Software Engineering Intern** | San Francisco, California | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1154680405&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Nirmata | **AI Product Engineer Intern** | San Jose, California | 🔀 Hybrid | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1180186101&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | indie | **Camera Host Tools Intern** | San Jose, California | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2590358652&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
 <a name="readme-category-finance-and-investment"></a>
