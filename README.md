@@ -4,7 +4,7 @@
 
 Internships and co-ops for students and recent graduates.
 
-![Openings](https://img.shields.io/badge/Openings-416-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-11-16a34a) ![Companies](https://img.shields.io/badge/Companies-99-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-416-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-12-16a34a) ![Companies](https://img.shields.io/badge/Companies-99-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-internships/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme#connect)
 
@@ -14,8 +14,8 @@ Internships and co-ops for students and recent graduates.
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [Engineering - Software](#readme-category-engineering-software) · 62 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 46 | [Finance and Investment](#readme-category-finance-and-investment) · 33 |
-| [Marketing and Communications](#readme-category-marketing-and-communications) · 32 | [Data and Analytics](#readme-category-data-and-analytics) · 19 | [Education and Training](#readme-category-education-and-training) · 18 |
+| [Engineering - Software](#readme-category-engineering-software) · 61 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 46 | [Finance and Investment](#readme-category-finance-and-investment) · 33 |
+| [Marketing and Communications](#readme-category-marketing-and-communications) · 32 | [Data and Analytics](#readme-category-data-and-analytics) · 20 | [Education and Training](#readme-category-education-and-training) · 18 |
 | [Engineering - Hardware](#readme-category-engineering-hardware) · 17 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 15 | [Engineering (Mechanical)](#readme-category-engineering-mechanical) · 14 |
 | [Engineering (General)](#readme-category-engineering-general) · 13 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 13 | [Engineering - Civil](#readme-category-engineering-civil) · 12 |
 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 12 | [Operations](#readme-category-operations) · 10 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 10 |
@@ -32,7 +32,7 @@ Internships and co-ops for students and recent graduates.
 
 ### Engineering - Software
 
-62 listings · [Back to categories ↑](#browse-by-category)
+61 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
@@ -96,7 +96,6 @@ Internships and co-ops for students and recent graduates.
 | Appian Corporation | **Software Engineering Intern** | McLean, Virginia | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8699204101&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | SambaNova Systems | **Runtime Engineer Intern** | Austin, Texas / San Jose, California | 🏢 On-site | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8985018487&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | SambaNova Systems | **Cloud Platform Engineer Intern (San Jose)** | San Jose, California | — | 25 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9535440701&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Instead | **Software Engineering Intern** | San Francisco, California | 🏢 On-site | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1154680405&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | indie | **Camera Host Tools Intern** | San Jose, California | — | 24 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2590358652&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
 <a name="readme-category-r-d-research-and-science"></a>
@@ -241,10 +240,11 @@ Internships and co-ops for students and recent graduates.
 
 ### Data and Analytics
 
-19 listings · [Back to categories ↑](#browse-by-category)
+20 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| Toddle | **Intern, Growth** | Remote | 🏠 Remote | 🆕 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7998173442&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Airbnb | **Data Science Intern, Guest &amp; Host (PhD)** | San Francisco, California | 🏢 On-site | 🆕 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1008459538&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Roblox | **\[2027\] Analytics Data Product Intern** | San Mateo, California | 🔀 Hybrid | 18 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2513139257&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Unanet | **AI Data Strategy Intern** | Dulles Town Center, Virginia | 🏠 Remote | 18 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2986435731&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
@@ -778,4 +778,4 @@ Internships and co-ops for students and recent graduates.
 | Smiths Group | **Field Service Technician Apprentice - MEM** | Memphis, Tennessee | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9097998149&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
 
-<!-- Pages build: 0c66108ca4736d481acf572def0113754da2a5893295f023a78e11307ff645b0 -->
+<!-- Pages build: 5ba6c62024f6724e47b1c4949f1d2788adca32269707357b16bf2686a12e783f -->
