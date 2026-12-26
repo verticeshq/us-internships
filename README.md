@@ -4,7 +4,7 @@
 
 Internships and co-ops for students and recent graduates.
 
-![Openings](https://img.shields.io/badge/Openings-402-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-2-16a34a) ![Companies](https://img.shields.io/badge/Companies-98-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
+![Openings](https://img.shields.io/badge/Openings-402-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-0-16a34a) ![Companies](https://img.shields.io/badge/Companies-98-7c3aed) ![Updated](https://img.shields.io/badge/Updated-hourly-475569)
 
 [Browse the job board](https://verticeshq.github.io/us-internships/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme#connect)
 
@@ -105,8 +105,8 @@ Internships and co-ops for students and recent graduates.
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
-| Intuitive Surgical India | **AI Research Intern** | Sunnyvale, California | — | 🆕 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2498337552&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| CLO Virtual Fashion | **R&amp;D, Summer Intern (2027) - US (On-Site)** | United States | 🏢 On-site | 🆕 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4622292138&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Intuitive Surgical India | **AI Research Intern** | Sunnyvale, California | — | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2498337552&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| CLO Virtual Fashion | **R&amp;D, Summer Intern (2027) - US (On-Site)** | United States | 🏢 On-site | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4622292138&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Ramboll | **Intern, Environment &amp; Health** | Portland, Maine | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1119122323&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Ramboll | **Intern, Environment &amp; Health** | Boston, Massachusetts | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2917539831&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Ramboll | **Intern, Environment &amp; Health** | Westford, Massachusetts | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4959773941&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
