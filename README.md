@@ -4,9 +4,9 @@
 
 Internships and co-ops for students and recent graduates.
 
-![Openings](https://img.shields.io/badge/Openings-345-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-1-16a34a) ![Companies](https://img.shields.io/badge/Companies-90-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
+![Openings](https://img.shields.io/badge/Openings-346-2563eb) ![Posted today or yesterday](https://img.shields.io/badge/Posted_today_or_yesterday-4-16a34a) ![Companies](https://img.shields.io/badge/Companies-91-7c3aed) ![Updated](https://img.shields.io/badge/Updated-every_3_hours-475569)
 
-**Feed last refreshed:** Internships: 2026-12-30 11:00 UTC
+**Feed last refreshed:** Internships: 2026-12-30 20:00 UTC
 
 [Browse the job board](https://verticeshq.github.io/us-internships/) · [Explore on Vertices](https://www.verticeshq.com/jobs/search?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) · [Connect your AI](https://www.verticeshq.com/agent?utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme#connect)
 
@@ -18,7 +18,10 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| AECOM | **Engineering Intern III** | Honolulu, Hawaii | — | 🆕 30 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5974929245&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Expeditors | **Business Operations Intern** | Hawthorne, California | — | 🆕 29 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4704813225&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| The Nielsen Company | **Summer Finance Internship** | New York, New York | — | 🆕 29 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6326744237&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AECOM | **Interior Design Intern** | Boston, Massachusetts | 🔀 Hybrid | 🆕 29 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7423258611&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Ramboll | **Intern, Air Quality** | San Francisco, California | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1122707873&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Smiths Group | **Customer Reliability Engineer Intern (PT)** | Port Arthur, Texas | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2449156976&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Advantest | **Legal Summer Internship** | San Jose, California | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4842334203&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
@@ -59,90 +62,28 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | Advantest | **Electrical Engineering Intern** | San Jose, California | — | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1038584569&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Intuitive Surgical India | **Brand and Content Strategy Intern** | Sunnyvale, California | — | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1102197803&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Airbnb | **Legal Intern, Policy** | Remote | 🏠 Remote | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2796446821&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Eurofins | **Biochemistry Intern** | Lancaster, Pennsylvania | 🏢 On-site | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4690457573&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Waymo | **2027 Summer Intern, MS/PhD, Software Engineer** | San Francisco, California | 🔀 Hybrid | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6738622312&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | AECOM | **Aviation Planning Intern** | Philadelphia, Pennsylvania | — | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8843009428&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Unanet | **Solutions Engineer Intern** | Dulles Town Center, Virginia | 🏠 Remote | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8993842114&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | BEUMER Group | **AI Development Intern** | Somerset, New Jersey | — | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9387528740&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | The New York Times | **Program Operations Intern, Global Security** | New York, New York | 🔀 Hybrid | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9862135548&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | AbbVie | **2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate)** | North Chicago, Illinois | 🏢 On-site | 20 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7171105535&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Advantest | **Human Resources Intern** | Lake Forest, California | 🏢 On-site | 19 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1232017690&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Intuitive Surgical India | **Brand and Creative Studio Editor Intern** | Sunnyvale, California | — | 19 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5797179242&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
 ## Browse by category
 
 | Jump to a category | | |
 | --- | --- | --- |
-| [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 50 | [Engineering - Software](#readme-category-engineering-software) · 49 | [Marketing and Communications](#readme-category-marketing-and-communications) · 31 |
-| [Data and Analytics](#readme-category-data-and-analytics) · 17 | [Finance and Investment](#readme-category-finance-and-investment) · 15 | [Education and Training](#readme-category-education-and-training) · 14 |
+| [Engineering - Software](#readme-category-engineering-software) · 49 | [R&amp;D / Research and Science](#readme-category-r-d-research-and-science) · 49 | [Marketing and Communications](#readme-category-marketing-and-communications) · 31 |
+| [Data and Analytics](#readme-category-data-and-analytics) · 17 | [Finance and Investment](#readme-category-finance-and-investment) · 16 | [Education and Training](#readme-category-education-and-training) · 14 |
 | [Human Resources and Recruitment](#readme-category-human-resources-and-recruitment) · 13 | [Operations](#readme-category-operations) · 13 | [Engineering - Civil](#readme-category-engineering-civil) · 11 |
-| [Engineering - Mechanical](#readme-category-engineering-mechanical) · 11 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 11 | [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 10 |
-| [Accounting and Auditing](#readme-category-accounting-and-auditing) · 9 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 9 | [Engineering - Hardware](#readme-category-engineering-hardware) · 8 |
+| [Engineering - Mechanical](#readme-category-engineering-mechanical) · 11 | [Sales and Business Growth](#readme-category-sales-and-business-growth) · 11 | [Design (UI/UX/Graphic)](#readme-category-design-ui-ux-graphic) · 10 |
+| [Legal, Risk and Compliance](#readme-category-legal-risk-and-compliance) · 10 | [Accounting and Auditing](#readme-category-accounting-and-auditing) · 9 | [Engineering - Hardware](#readme-category-engineering-hardware) · 8 |
 | [Engineering (General)](#readme-category-engineering-general) · 8 | [Information Technology](#readme-category-information-technology) · 8 | [Supply Chain, Logistics and Procurement](#readme-category-supply-chain-logistics-and-procurement) · 7 |
 | [Healthcare - Non-Clinical](#readme-category-healthcare-non-clinical) · 6 | [Other / General](#readme-category-other-general) · 6 | [Product Management](#readme-category-product-management) · 5 |
 | [Production and Manufacturing](#readme-category-production-and-manufacturing) · 5 | [Quality Assurance and Testing](#readme-category-quality-assurance-and-testing) · 5 | [Project and Program Management](#readme-category-project-and-program-management) · 4 |
 | [Administrative and Office Support](#readme-category-administrative-and-office-support) · 3 | [Art and Creative](#readme-category-art-and-creative) · 3 | [Business Development](#readme-category-business-development) · 3 |
 | [Consulting](#readme-category-consulting) · 3 | [Security (IT/Physical)](#readme-category-security-it-physical) · 3 | [Architecture and Interior Design](#readme-category-architecture-and-interior-design) · 2 |
 | [Content and Copywriting](#readme-category-content-and-copywriting) · 1 | [Laboratory operations / inventory role best mapped to Operations; but jobCategory enum values only, use Operations](#readme-category-laboratory-operations-inventory-role-best-mapped-to-operations-but-jobcategory-enum-values-only-use-operations) · 1 | [Technical Support](#readme-category-technical-support) · 1 |
-
-<a name="readme-category-r-d-research-and-science"></a>
-
-### R&amp;D / Research and Science
-
-50 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Ramboll | **Intern, Air Quality** | San Francisco, California | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1122707873&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| CLO Virtual Fashion | **R&amp;D, Summer Intern (2027) - US (On-Site)** | United States | 🏢 On-site | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4622292138&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Ramboll | **Intern, Environment &amp; Health** | Portland, Maine | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1119122323&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Ramboll | **Intern, Environment &amp; Health** | Boston, Massachusetts | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2917539831&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Ramboll | **Intern, Environment &amp; Health** | Westford, Massachusetts | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4959773941&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Ramboll | **Intern, Environment &amp; Health** | Princeton, New Jersey | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5463982885&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| OceanX | **Science Intern** | New York, New York | 🔀 Hybrid | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5799972828&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Ramboll | **Intern, Environment &amp; Health** | New York, New York | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7939351861&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Bosch Group | **AI/ML: Foundation Models - Intern** | Sunnyvale, California | — | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1095617935&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Waymo | **2027 Summer Intern, MS/PhD, Machine Learning Intern** | Mountain View, California | 🔀 Hybrid | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2237748511&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Eurofins | **Biochemistry Intern** | Lancaster, Pennsylvania | 🏢 On-site | 21 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4690457573&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Intuitive Surgical India | **Medical Device Biological Safety, Sterilization and Reprocessing Intern** | Sunnyvale, California | — | 17 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8523822946&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Bioinformatics Intern - Spatial Transcriptomics &amp; LLM-based Spatial-Analysis (PhD)** | South San Francisco, California | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1311658929&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Epidemiology Intern (PhD)** | North Chicago, Illinois | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3697835069&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Biologics Analytical Research &amp; Development Intern** | North Chicago, Illinois | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5653949055&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern** | North Chicago, Illinois | — | 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3372452934&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Peptide Process Chemistry Intern (PhD)** | North Chicago, Illinois | — | 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8464472529&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Eurofins | **BioSafety Intern** | Lancaster, Pennsylvania | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7922829986&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 QTAS (Quantitative, Translational &amp; ADME Sciences) Intern (PhD)** | South San Francisco, California | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1076822356&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Analytical R&amp;D Intern - Peptide Analytical Science (PhD)** | North Chicago, Illinois | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1749351771&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Computational Chemistry Intern (PhD)** | North Chicago, Illinois | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1838309519&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Translational Safety Pharmacology New Approach Methodologies (NAMs) Intern** | North Chicago, Illinois | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4600917677&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Bosch Group | **Scalable Firmware Update Systems Intern** | Pittsburgh, Pennsylvania | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7531312624&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 QTAS (Quantitative, Translational &amp; ADME Sciences) Intern (PhD)** | North Chicago, Illinois | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9300864973&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AECOM | **Science Intern – Hiring Event with AECOM – Coral Gables, FL** | Coral Gables, Florida | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1113757002&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Clinical Pharmacology Intern (PhD)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1720026159&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1787001929&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 R&amp;D Process Engineering Intern (PhD)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2822746754&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Safety Pharmacology Neurobehavioral Intern (Masters)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6409896172&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Human Factors Center of Excellence Intern** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6976568912&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Drug Product Design and Development Intern (PhD)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8999753953&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern** | North Chicago, Illinois | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2031875177&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 mRNA Process Development Intern** | North Chicago, Illinois | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4349923861&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Databricks | **PhD GenAI Research Scientist Intern** | San Francisco, California | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7473279236&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Syngenta Group | **Wheat Early-Stage Breeding Summer Intern** | Junction City, Kansas | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2368958004&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Agentic AI Intern (PhD)** | Cambridge, Massachusetts | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2516942768&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Western Digital | **Summer 2027 Intern - Electroplating &amp; Thin-Film Materials (HAMR)** | San Jose, California | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2612948532&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Western Digital | **Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer** | Fremont, California | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3371579935&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| IMC | **Research Analyst Intern - Summer 2027** | Chicago, Illinois | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3737110294&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Genomic Medicine Intern (PhD)** | North Chicago, Illinois | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1001505941&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Bosch Group | **AI Research Intern** | Pittsburgh, Pennsylvania | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1932499756&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Biologics Analytical R&amp;D Intern - Data Science (AI/ML) Applications** | North Chicago, Illinois | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3031373963&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Anthropic | **Anthropic Fellows Program, The Anthropic Institute (Economics &amp; Policy)** | Remote | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2197690259&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Roblox | **\[2027\] Applied Scientist - PhD Intern** | San Mateo, California | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5952992036&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern** | South San Francisco, California | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1024656295&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Datadog | **Research Science Intern (PhD)** | New York, New York | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1095782929&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| IMC | **Deep Learning Research Intern - Summer 2027 - New York** | New York, New York | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5215230695&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Waymo | **2027 Summer Intern, PhD, Research, Multimodal LLM** | Mountain View, California | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6374887145&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Waymo | **2027 Summer Intern, PhD, Generative Sensor Simulation** | Mountain View, California | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8592946192&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AbbVie | **2027 Tissue Materials Science Intern** | Irvine, California | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8732953465&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
 <a name="readme-category-engineering-software"></a>
 
@@ -201,6 +142,64 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | Raft | **AI/ML Intern - Summer 2027** | McLean, Virginia | 🏠 Remote | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4511422172&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Raft | **Full Stack Engineering Intern - Summer 2027** | McLean, Virginia | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4992759217&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Optiver | **FutureFocus: Tech 2027** | Chicago, Illinois | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9478379441&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+
+<a name="readme-category-r-d-research-and-science"></a>
+
+### R&amp;D / Research and Science
+
+49 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| Ramboll | **Intern, Air Quality** | San Francisco, California | — | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1122707873&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| CLO Virtual Fashion | **R&amp;D, Summer Intern (2027) - US (On-Site)** | United States | 🏢 On-site | 24 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4622292138&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Ramboll | **Intern, Environment &amp; Health** | Portland, Maine | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1119122323&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Ramboll | **Intern, Environment &amp; Health** | Boston, Massachusetts | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2917539831&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Ramboll | **Intern, Environment &amp; Health** | Westford, Massachusetts | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4959773941&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Ramboll | **Intern, Environment &amp; Health** | Princeton, New Jersey | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5463982885&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| OceanX | **Science Intern** | New York, New York | 🔀 Hybrid | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5799972828&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Ramboll | **Intern, Environment &amp; Health** | New York, New York | 🏢 On-site | 23 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7939351861&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Bosch Group | **AI/ML: Foundation Models - Intern** | Sunnyvale, California | — | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1095617935&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Waymo | **2027 Summer Intern, MS/PhD, Machine Learning Intern** | Mountain View, California | 🔀 Hybrid | 22 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2237748511&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Intuitive Surgical India | **Medical Device Biological Safety, Sterilization and Reprocessing Intern** | Sunnyvale, California | — | 17 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8523822946&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Bioinformatics Intern - Spatial Transcriptomics &amp; LLM-based Spatial-Analysis (PhD)** | South San Francisco, California | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1311658929&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Epidemiology Intern (PhD)** | North Chicago, Illinois | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3697835069&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Biologics Analytical Research &amp; Development Intern** | North Chicago, Illinois | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5653949055&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern** | North Chicago, Illinois | — | 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3372452934&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Peptide Process Chemistry Intern (PhD)** | North Chicago, Illinois | — | 15 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8464472529&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Eurofins | **BioSafety Intern** | Lancaster, Pennsylvania | 🏢 On-site | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7922829986&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 QTAS (Quantitative, Translational &amp; ADME Sciences) Intern (PhD)** | South San Francisco, California | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1076822356&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Analytical R&amp;D Intern - Peptide Analytical Science (PhD)** | North Chicago, Illinois | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1749351771&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Computational Chemistry Intern (PhD)** | North Chicago, Illinois | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1838309519&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Translational Safety Pharmacology New Approach Methodologies (NAMs) Intern** | North Chicago, Illinois | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4600917677&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Bosch Group | **Scalable Firmware Update Systems Intern** | Pittsburgh, Pennsylvania | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7531312624&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 QTAS (Quantitative, Translational &amp; ADME Sciences) Intern (PhD)** | North Chicago, Illinois | — | 9 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9300864973&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AECOM | **Science Intern – Hiring Event with AECOM – Coral Gables, FL** | Coral Gables, Florida | 🔀 Hybrid | 8 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1113757002&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Clinical Pharmacology Intern (PhD)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1720026159&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Investigative Toxicology Complex In Vitro Models Intern (PhD)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1787001929&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 R&amp;D Process Engineering Intern (PhD)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2822746754&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Safety Pharmacology Neurobehavioral Intern (Masters)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6409896172&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Human Factors Center of Excellence Intern** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6976568912&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Drug Product Design and Development Intern (PhD)** | North Chicago, Illinois | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8999753953&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern** | North Chicago, Illinois | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2031875177&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 mRNA Process Development Intern** | North Chicago, Illinois | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4349923861&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Databricks | **PhD GenAI Research Scientist Intern** | San Francisco, California | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7473279236&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Syngenta Group | **Wheat Early-Stage Breeding Summer Intern** | Junction City, Kansas | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2368958004&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Agentic AI Intern (PhD)** | Cambridge, Massachusetts | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2516942768&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Western Digital | **Summer 2027 Intern - Electroplating &amp; Thin-Film Materials (HAMR)** | San Jose, California | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2612948532&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Western Digital | **Summer 2027 Intern- Material Scientist / Thin Film Processes Engineer** | Fremont, California | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3371579935&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| IMC | **Research Analyst Intern - Summer 2027** | Chicago, Illinois | — | 3 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3737110294&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Genomic Medicine Intern (PhD)** | North Chicago, Illinois | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1001505941&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Bosch Group | **AI Research Intern** | Pittsburgh, Pennsylvania | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1932499756&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Biologics Analytical R&amp;D Intern - Data Science (AI/ML) Applications** | North Chicago, Illinois | — | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3031373963&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Anthropic | **Anthropic Fellows Program, The Anthropic Institute (Economics &amp; Policy)** | Remote | 🏠 Remote | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2197690259&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Roblox | **\[2027\] Applied Scientist - PhD Intern** | San Mateo, California | 🔀 Hybrid | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5952992036&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Bio CMC (Chemistry, Manufacturing, and Control) Drug Substance Intern** | South San Francisco, California | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1024656295&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Datadog | **Research Science Intern (PhD)** | New York, New York | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1095782929&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| IMC | **Deep Learning Research Intern - Summer 2027 - New York** | New York, New York | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5215230695&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Waymo | **2027 Summer Intern, PhD, Research, Multimodal LLM** | Mountain View, California | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6374887145&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Waymo | **2027 Summer Intern, PhD, Generative Sensor Simulation** | Mountain View, California | 🔀 Hybrid | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8592946192&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AbbVie | **2027 Tissue Materials Science Intern** | Irvine, California | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8732953465&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
 <a name="readme-category-marketing-and-communications"></a>
 
@@ -272,10 +271,11 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 ### Finance and Investment
 
-15 listings · [Back to categories ↑](#browse-by-category)
+16 listings · [Back to categories ↑](#browse-by-category)
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| The Nielsen Company | **Summer Finance Internship** | New York, New York | — | 🆕 29 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6326744237&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Stripe | **Finance &amp; Strategy Intern** | New York | 🔀 Hybrid | 17 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9748952462&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | OpenFX | **LATAM Market Intelligence Intern** | Miami, Florida | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1419360204&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Planet | **Intern, Finance &amp; Accounting** | San Francisco, California | 🔀 Hybrid | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1480307163&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
@@ -367,8 +367,8 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 
 | Company | Role | Location | Work model | Posted | Apply |
 | --- | --- | --- | --- | ---: | :---: |
+| AECOM | **Engineering Intern III** | Honolulu, Hawaii | — | 🆕 30 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5974929245&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | AECOM | **Traffic Engineer Intern** | Birmingham, Alabama | — | 16 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=5894726042&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AECOM | **Structural Engineering Intern** | Providence, Rhode Island | 🔀 Hybrid | 14 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1113962314&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | AECOM | **Rail Engineering Intern** | Chicago, Illinois | — | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1124525150&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | AECOM | **Engineering Intern II** | Honolulu, Hawaii | — | 11 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9833149061&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Egis Group | **Intern, Construction Inspector** | Chicago, Illinois | — | 10 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2497852663&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
@@ -419,6 +419,25 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | Uber Freight | **Sales Intern, Mid Market (Summer 2027)** | Chicago, Illinois | 🔀 Hybrid | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1054560689&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Snowflake | **Sales Development Representative Intern (Summer 2027, Atlanta)** | Atlanta, Georgia | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=1081081160&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
+<a name="readme-category-design-ui-ux-graphic"></a>
+
+### Design (UI/UX/Graphic)
+
+10 listings · [Back to categories ↑](#browse-by-category)
+
+| Company | Role | Location | Work model | Posted | Apply |
+| --- | --- | --- | --- | ---: | :---: |
+| AECOM | **Interior Design Intern** | Boston, Massachusetts | 🔀 Hybrid | 🆕 29 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7423258611&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Codal | **Design Intern - Summer 2027 Internship** | Chicago, Illinois | 🔀 Hybrid | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9051041376&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Duolingo | **Technical Animator, Thrive Intern** | Pittsburgh, Pennsylvania | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2299328375&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Duolingo | **Creative Technology, Thrive Intern** | Pittsburgh, Pennsylvania | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3071489018&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Duolingo | **Motion Designer Thrive Intern** | Detroit, Michigan | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7894526940&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Sony Music Entertainment | **Summer 2027 Design and Production Internship, Los Angeles - Onsite** | Los Angeles, California | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2886044184&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Databricks | **Product Design Intern (2027 Start)** | San Francisco, California / Seattle, Washington | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6643382862&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| DoorDash USA | **Product Design, Intern (Summer 2027)** | San Francisco, California / New York, New York | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4117306975&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| AECOM | **Interior Design Intern** | Chicago, Illinois | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2569359540&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+| Bosch Group | **Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools** | Atlanta, Georgia | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6874023894&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
+
 <a name="readme-category-legal-risk-and-compliance"></a>
 
 ### Legal, Risk and Compliance
@@ -455,24 +474,6 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | Frazier &amp; Deeter | **Campus 2028 Summer Tax Intern** | Alpharetta, Georgia / Atlanta, Georgia +4 more | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2859039513&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Frazier &amp; Deeter | **Campus 2028 Summer Assurance Intern** | Atlanta, Georgia / Huntsville, Alabama +1 more | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6300141577&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 | Frazier &amp; Deeter | **Campus 2028 Spring Tax Intern** | Canton, Massachusetts / Charlotte, North Carolina +6 more | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=8205617283&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-
-<a name="readme-category-design-ui-ux-graphic"></a>
-
-### Design (UI/UX/Graphic)
-
-9 listings · [Back to categories ↑](#browse-by-category)
-
-| Company | Role | Location | Work model | Posted | Apply |
-| --- | --- | --- | --- | ---: | :---: |
-| Codal | **Design Intern - Summer 2027 Internship** | Chicago, Illinois | 🔀 Hybrid | 28 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9051041376&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Duolingo | **Technical Animator, Thrive Intern** | Pittsburgh, Pennsylvania | — | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2299328375&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Duolingo | **Creative Technology, Thrive Intern** | Pittsburgh, Pennsylvania | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=3071489018&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Duolingo | **Motion Designer Thrive Intern** | Detroit, Michigan | 🏢 On-site | 7 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=7894526940&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Sony Music Entertainment | **Summer 2027 Design and Production Internship, Los Angeles - Onsite** | Los Angeles, California | 🏢 On-site | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2886044184&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Databricks | **Product Design Intern (2027 Start)** | San Francisco, California / Seattle, Washington | — | 4 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6643382862&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| DoorDash USA | **Product Design, Intern (Summer 2027)** | San Francisco, California / New York, New York | 🏢 On-site | 1 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=4117306975&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| AECOM | **Interior Design Intern** | Chicago, Illinois | — | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=2569359540&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
-| Bosch Group | **Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools** | Atlanta, Georgia | 🏢 On-site | 30 Nov | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=6874023894&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
 <a name="readme-category-engineering-hardware"></a>
 
@@ -728,4 +729,4 @@ Showing up to 50 most recently posted jobs across all categories. These also app
 | Smiths Group | **Field Service Technician Apprentice - MEM** | Memphis, Tennessee | 🏠 Remote | 2 Dec | [Apply ↗](https://www.verticeshq.com/jobs/search?jobId=9097998149&utm_source=github&utm_medium=job_board&utm_campaign=us_internship&utm_content=readme) |
 
 
-<!-- Pages build: f049cfa9f523684c029e94e2ba480216e41e702f2612ef11d702ea493d0f7c87 -->
+<!-- Pages build: ecf518727c1b2d773b1e4b00f7ebb0ecea6493ddf33ade89b036333fa201e91e -->
